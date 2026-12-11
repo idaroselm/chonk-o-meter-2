@@ -1,0 +1,15 @@
+# Labeling tool and src/01, 02, 09: standard library only.
+# src/03_clip.py (conditions 1 and 2):
+torch>=2.2
+open_clip_torch>=2.24
+pillow>=10.0
+numpy>=1.26
+scikit-learn>=1.4
+# src/04_vlm_zeroshot.py (condition 3) and later LoRA:
+transformers>=4.57
+accelerate>=1.0
+# src/10_figures.py:
+matplotlib>=3.8
+# app/app.py (demo):
+peft>=0.13
+gradio>=4.44

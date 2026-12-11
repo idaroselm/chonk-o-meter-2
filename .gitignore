@@ -1,0 +1,13 @@
+# Photos are not re-hosted (Oxford-IIIT Pet: CC BY-SA 4.0, copyright stays with the photographers)
+data/raw/
+data/images/
+*.tmp
+__pycache__/
+.venv/
+.DS_Store
+colab_bundle.zip
+adapters/
+_preview/
+c4_results.zip
+data/images/demo_raw/
+_to_delete/
