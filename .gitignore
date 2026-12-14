@@ -11,3 +11,6 @@ _preview/
 c4_results.zip
 data/images/demo_raw/
 _to_delete/
+
+# Office lock files
+~$*

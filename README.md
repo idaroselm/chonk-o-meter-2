@@ -2,7 +2,7 @@
 
 Ida Metiam · DS 5690 Generative AI Models in Theory and Practice · Vanderbilt University · Fall 2026
 
-**Video:** [VIDEO LINK] · **Demo:** [Hugging Face Space](https://huggingface.co/spaces/idaroselm/chonk-o-meter-2) (code in [`app/`](app/)) · **Plan and findings log:** [`results/FINDINGS.md`](results/FINDINGS.md)
+**Video:** [recorded presentation, 12:49](video/Metiamil_DS5690_Final_Project.mp4) ([slides](video/Chonk-O-meter%202.0%20Video%20Slides.pptx)) · **Demo:** [Hugging Face Space](https://huggingface.co/spaces/idaroselm/chonk-o-meter-2) (code in [`app/`](app/)) · **Plan and findings log:** [`results/FINDINGS.md`](results/FINDINGS.md)
 
 **In short.** I scored 480 cat photos on the veterinary 9-point Body Condition Score (BCS) and compared four ways of
 adapting two models, CLIP and Qwen3-VL-4B, each used as-is and with training.
@@ -188,6 +188,7 @@ notebooks/    c4_lora_colab.ipynb (condition 4)
 results/      preds_<condition>.csv, test_metrics*.csv, c4_history.csv, c4_run.json, reasons, FINDINGS.md
 figures/      fig1-fig4
 app/          Gradio demo, self-contained (includes the condition 4 LoRA adapter); deployed as a Hugging Face Space
+video/        the recorded presentation (Metiamil_DS5690_Final_Project.mp4) and its slides (.pptx)
 LICENSE       MIT (code)
 ```
 
