@@ -34,8 +34,8 @@ feed image features to an instruction-tuned language model (Liu et al., 2023; Ba
 low-rank weight updates (Hu et al., 2021). VLMs still miss simple visual judgments (Saxena et al., 2025; Tartaglini et
 al., 2026).
 
-**Research question.** How much does each step (zero-shot embeddings, a trained probe, rubric prompting, LoRA)
-improve agreement with human BCS labels, and does long fur fool the models?
+**Research question.** How much does each step (zero-shot embeddings, a trained probe, rubric prompting, LoRA) improve
+agreement with human BCS labels, and does a model judge body shape rather than shortcuts like breed or long fur?
 
 ## 2. Methods
 
@@ -117,7 +117,8 @@ three-quarters of this ceiling.
 
 ## 5. Discussion
 
-**The untrained VLM defaults to "ideal."** Score-first, it answered 5 for 96 of 98 photos. Reason-first, it spread
+**The untrained VLM defaults to "ideal."** Score-first, it answered 5 for 96 of 98 photos. My hypothesis, not tested
+here, is that instruction tuning favors the safe, plausible answer, and 5 is the safest score. Reason-first, it spread
 its answers but found no signal (kappa -0.03), often copying the rubric's wording for a 4 even when no waist was
 visible. The rubric gave it vocabulary, not the ability to map what it sees onto it; a promising 20-photo pilot (0.44)
 turned out to be noise. Told to ignore fur, it scored 17 of 28 long-haired cats a 4; I scored all of them 5 or 6.
